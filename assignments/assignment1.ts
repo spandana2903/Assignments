@@ -46,7 +46,7 @@ console.log("Title of a book:"+title);
 let numOfEmp:number=500;
 console.log("Number of employees in a company:"+numOfEmp);
 //16.Time of an event: 2:30 PM
-let eventTime:string='2:30PM';
+let eventTime:any="2:30PM";
 console.log("Time of an event:"+eventTime);
 //17.Name of a country: "United States"
 let countryName:string="United States";
